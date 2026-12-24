@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Thuto Entle — Beautiful Education for All</title>
-<meta name="description" content="Thuto Entle — Community Education & Skills Development NGO. Beautiful Education for All."/>
+<meta name="description" content="Thuto Entle — Community Education & Skills Development NPO. Beautiful Education for All."/>
 <link id="favicon" rel="icon" href="logo.png"/>
 <style>
   :root{--bg:#0b0f14;--card:#121721;--text:#eaf2f7;--muted:#9fb4c3;--accent:#00d1b2;--line:#182433;--pill:#0c2a2f}
@@ -115,7 +115,7 @@
   <header id="home">
     <div class="overlay"></div>
     <div class="hero container">
-      <span class="pill">Community Education & Skills Development NGO</span>
+      <span class="pill">Community Education & Skills Development NPO</span>
       <h1>Empowering skills. Changing lives.</h1>
       <p class="lead">We partner with communities to deliver practical, job-ready training for youth, women and adults.</p>
       <div class="stats">
@@ -131,7 +131,7 @@
     <div class="container">
       <h2>About Thuto Entle</h2>
       <p class="muted">
-        Thuto Entle is a community-driven NGO dedicated to empowering youth, women, and adults through skills development, training, and education.
+        Thuto Entle is a community-driven NPO dedicated to empowering youth, women, and adults through skills development, training, and education.
       </p>
       <div class="grid">
         <div class="card">
@@ -184,7 +184,7 @@
   <section id="courses">
     <div class="container">
       <h2>Courses (Aganang)</h2>
-      <p class="muted">Courses are locked until a once-off R100 registration fee is confirmed.</p>
+      <p class="muted">Courses are locked until a once-off R500 registration fee is confirmed.</p>
       <div class="grid" id="courseGrid"></div>
     </div>
   </section>
@@ -239,10 +239,10 @@
     <div class="container">
       <h2>Contact</h2>
       <div class="grid">
-        <div class="card"><b>Email</b><br><a href="mailto:info@thutoentle.org">info@thutoentle.org</a></div>
+        <div class="card"><b>Email</b><br><a href="mailto:info@thutoentle.org">info@thutoentle.org.za</a></div>
         <div class="card"><b>Phone</b><br><a href="tel:(010)0179970">(010) 017 9970</a></div>
         <div class="card"><b>Address</b><br>P.O Box 272 Krugersdorp 1744</div>
-        <div class="card"><b>Socials</b><br>@thutoentle.org</div>
+        <div class="card"><b>Socials</b><br>@thutoentle.org.za</div>
       </div>
     </div>
   </section>
@@ -292,7 +292,7 @@
             <div class="actions"><button class="btn ghost" onclick="portalLogout()">Logout</button></div>
           </div>
           <div class="card">
-            <b>Registration Fee (R100)</b>
+            <b>Registration Fee (R500)</b>
             <p class="muted" id="feeStatus">Status: Unpaid</p>
             <div class="donate-opts">
               <button onclick="showEFT()">Pay via EFT</button>
@@ -364,7 +364,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="container">
-      <small>&copy; <span id="year"></span> Thuto Entle • Beautiful Education for All • <span class="mono">www.thutoentle.org</span></small>
+      <small>&copy; <span id="year"></span> Thuto Entle • Beautiful Education for All • <span class="mono">www.thutoentle.org.za</span></small>
     </div>
   </footer>
 
@@ -412,16 +412,16 @@ const PROGRAM_DETAILS = {
 };
 
 const COURSES = [
-  { id:'glass', name:'Glass & Aluminium' },
+  { id:'glass', name:'Glazing & Aluminium' },
   { id:'weld',  name:'Welding' },
   { id:'brick', name:'Bricklaying & Plastering' },
   { id:'sew',   name:'Sewing & Design' },
 ];
 
-const EFT = `Account Holder: Thuto Entle
-Bank: Capitec Bank
-Account No: 2436168748
-Branch Code: 470010`;
+const EFT = `Account Holder: Thuto Entle Community Education & Skills Development Institute
+Bank: Capitec Business Bank
+Account No: 1055113762
+Branch Code: 450105`;
 
 const DEFAULT_LOGO_SRC = 'logo.png';
 
@@ -707,7 +707,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
   renderCourses(false, []);
   document.getElementById('eftDetails').textContent = EFT;
   loadSavedLogo();
-  addBubble("Hi! I'm Thuto Assistant. How can I help?");
+  addBubble("Hi! I'm Thuso. How can I help?");
 });
 </script>
 </body>
